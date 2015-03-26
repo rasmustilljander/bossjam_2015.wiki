@@ -1,21 +1,8 @@
-### Game ideas
-* Generic 2D platformer
 
-* Risk of rain inspired
+### [Game ideas](https://github.com/Meraz/bossjam_2015/wiki/Game-ideas)
 
-* SS13 inspired
+### [General ideas](https://github.com/Meraz/bossjam_2015/wiki/General-ideas)
 
-
-### Implementation ideas
-
-* Rectangle collision
-
-* Handheld controller
-
-* SFML
-
-
-### General ideas
-* License0
+### [Implementation ideas](https://github.com/Meraz/bossjam_2015/wiki/Implementation-ideas)
 
 ### [Meetups](https://github.com/Meraz/bossjam_2015/wiki/Meetups)
