@@ -18,5 +18,4 @@
 ### General ideas
 * License0
 
-### Meetups
-
+### [Meetups](https://github.com/Meraz/bossjam_2015/wiki/Meetups)
